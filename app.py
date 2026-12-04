@@ -27,13 +27,13 @@ with st.sidebar:
     st.title("My Portfolio")
 
     with st.expander("Tab 1 - My Profile", expanded=False):
-        st.write("**Name:** Madhangi")
-        st.write("**Year:** 2nd Year")
-        st.write("**College:** Sethu Institute of Technology")
+        st.write("Name: Madhangi")
+        st.write("Year: 3rd Year")
+        st.write("College: Sethu Institute of Technology")
 
         st.write("**Self Introduction:**")
         st.write(
-            "I am a second-year B.Tech Artificial Intelligence "
+            "I am a third-year B.Tech Artificial Intelligence "
             "and Data Science student interested in Python, "
             "Artificial Intelligence and Machine Learning. "
             "I enjoy developing innovative projects and "
